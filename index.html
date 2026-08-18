@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Wedding</title>
+  <meta name="description" content="Ucapan Selamat Pernikahan untuk Kak Ansel & Pasangan dari Tino & Nona.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/envelope.css">
+</head>
+<body>
+  <canvas id="petals-canvas"></canvas>
+
+  <div class="ambient-glow"></div>
+  <div class="ambient-vignette"></div>
+
+  <!-- Main Scene -->
+  <main class="experience-container" id="experienceContainer">
+
+    <header class="site-header" id="siteHeader">
+      <p class="sub-greeting">A Special Wedding Message</p>
+      <h1 class="main-title">Happy Wedding</h1>
+    </header>
+
+    <!-- 3D Envelope Scene -->
+    <div class="scene" id="sceneWrapper">
+      <div class="table-shadow" id="tableShadow"></div>
+
+      <div class="envelope-wrapper" id="envelopeWrapper" role="button" aria-label="Buka Amplop Ucapan" tabindex="0">
+        <div class="envelope" id="envelope">
+
+          <div class="envelope-back" id="envelopeBack">
+            <div class="envelope-lining"></div>
+          </div>
+
+          <!-- Simple cream rectangle peek inside envelope -->
+          <div class="letter-card-peek"></div>
+
+          <div class="envelope-left"></div>
+          <div class="envelope-right"></div>
+          <div class="envelope-bottom">
+            <div class="bottom-crease-shadow"></div>
+          </div>
+
+          <div class="envelope-flap" id="envelopeFlap">
+            <div class="flap-inner">
+              <div class="flap-grain"></div>
+            </div>
+            <div class="wax-seal" id="waxSeal" title="Buka amplop">
+              <div class="seal-organic-rim"></div>
+              <div class="seal-inner-stamp">
+                <span class="seal-monogram">A</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="instruction-guide" id="instructionGuide">
+      <span class="guide-text">Klik amplop untuk membuka</span>
+    </div>
+
+  </main>
+
+  <!-- ============================================================
+       LETTER OVERLAY - completely separate from the envelope
+       ============================================================ -->
+  <div class="letter-overlay" id="letterOverlay">
+    <div class="letter-overlay-backdrop" id="letterBackdrop"></div>
+
+    <article class="letter-card" id="letterCard">
+      <div class="card-paper-texture"></div>
+      <div class="paper-fold-crease"></div>
+      <div class="paper-fine-border"></div>
+
+      <button class="btn-close-card" id="btnCloseCard" title="Tutup" aria-label="Tutup">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="card-inner-content">
+
+        <!-- Letterhead Header -->
+        <div class="card-header">
+          <div class="wax-monogram-emblem"><span>A</span></div>
+          <span class="card-tagline">The Holy Matrimony & Wedding Celebration</span>
+          <p class="wedding-date-top">20 Agustus 2026</p>
+          <div class="gold-divider">
+            <span class="divider-diamond">◆</span>
+          </div>
+          <h2 class="couple-names">Kak Ansel & Pasangan</h2>
+        </div>
+
+        <div class="card-body">
+
+          <!-- Bible Quote (Rata Tengah) -->
+          <blockquote class="wedding-quote">
+            "Kasih itu sabar; kasih itu murah hati; ia tidak cemburu. Ia tidak memegahkan diri dan tidak sombong. Ia menutupi segala sesuatu, percaya segala sesuatu, mengharapkan segala sesuatu, sabar menanggung segala sesuatu. Kasih tidak berkesudahan."
+            <cite class="quote-verse">— 1 Korintus 13:4, 7-8a</cite>
+          </blockquote>
+
+          <div class="letter-text-section">
+            <p class="greeting-salutation">Untuk <strong>Kak Ansel</strong> dan pasangan terkasih,</p>
+
+            <p class="letter-paragraph">
+              Selamat menempuh babak baru yang kudus dan penuh sukacita ini. Melihat Kak Ansel melangkah ke jenjang pernikahan membawa rasa haru, syukur, dan kebahagiaan yang sangat mendalam bagi kami.
+            </p>
+
+            <p class="letter-paragraph">
+              Semoga kasih yang telah mempersatukan kalian berdua senantiasa bertumbuh semakin kokoh setiap harinya. Kiranya rumah tangga yang dibangun ini selalu dipenuhi dengan damai sejahtera, saling menguatkan dan setia dalam setiap musim kehidupan, serta menjadi berkat bagi banyak orang.
+            </p>
+
+            <p class="letter-paragraph">
+              Kiranya kasih karunia Tuhan Yesus senantiasa menyertai, memberkati, dan memelihara cinta kalian berdua hingga selamanya. Selamat berbahagia dan selamat menempuh hidup baru!
+            </p>
+          </div>
+
+          <!-- Handwritten Signature with Botanical Rose Illustration -->
+          <div class="card-signature-block">
+            <p class="signature-intro">Dengan tulus, doa & penuh sukacita,</p>
+            <p class="signature-names">
+              <span>Tino & Nona</span>
+              <span class="signature-rose-icon" aria-hidden="true" title="Bunga Mawar">
+                <svg class="botanical-rose-svg" viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Stem -->
+                  <path d="M16 19v8.5c0 0-.4 1.5-.8 2" stroke="#4a634e" stroke-width="1.3" stroke-linecap="round"/>
+                  <!-- Leaf Left -->
+                  <path d="M16 23.5c-2.4-.4-5.2.4-6.2 2.2 1.4.4 4.2-.4 6.2-1.3z" fill="#587d5c" stroke="#3b573e" stroke-width="0.7"/>
+                  <!-- Leaf Right -->
+                  <path d="M16 21.5c2.4-.4 5.2-.2 6.4 1.4-1.4.4-4.2 0-6.4-.7z" fill="#587d5c" stroke="#3b573e" stroke-width="0.7"/>
+                  <!-- Sepals -->
+                  <path d="M12.5 18.5c1 1.5 3 1.8 3.5 1.8s2.5-.3 3.5-1.8c-.8-.8-2-1.2-3.5-1.2s-2.7.4-3.5 1.2z" fill="#4a634e"/>
+                  <!-- Rose Outer Petals -->
+                  <path d="M16 4.5c-4.2 0-7.2 2.8-7.2 6 0 3.2 2.4 6 7.2 7 4.8-1 7.2-3.8 7.2-7 0-3.2-3-6-7.2-6z" fill="#701124"/>
+                  <!-- Rose Middle Petals -->
+                  <path d="M16 5.8c-3 0-5.2 2-5.2 4.4 0 2.3 1.8 4.2 5.2 4.8 3.4-.6 5.2-2.5 5.2-4.8 0-2.4-2.2-4.4-5.2-4.4z" fill="#8e1b34"/>
+                  <!-- Rose Inner Petals Swirl -->
+                  <path d="M16 7.2c-1.8 0-3.2 1.3-3.2 2.8 0 1.4 1.1 2.5 3.2 2.9 2.1-.4 3.2-1.5 3.2-2.9 0-1.5-1.4-2.8-3.2-2.8z" fill="#b02646"/>
+                  <!-- Inner Heart Core Accent -->
+                  <path d="M15 8.6c0-.7.7-1.3 1.6-1.1.7.2 1.1.8.9 1.5-.2.7-.9 1.1-1.6.9-.4-.1-.7-.4-.7-.8" stroke="#d4af37" stroke-width="0.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </p>
+            <div class="gold-seal-badge">
+              <span>SEALED WITH LOVE & BLESSINGS</span>
+            </div>
+          </div>
+
+          <div class="card-bottom-actions">
+            <button class="btn-fold-back" id="btnFoldBack">
+              <i class="fa-solid fa-arrow-down"></i> Tutup Surat
+            </button>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- Music Widget -->
+  <aside class="music-widget" id="musicWidget">
+    <button class="music-toggle-btn" id="musicToggleBtn" aria-label="Putar / Hentikan Musik" title="Musik Pernikahan">
+      <div class="music-disc" id="musicDisc">
+        <i class="fa-solid fa-music"></i>
+      </div>
+      <div class="music-visualizer" id="musicVisualizer">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+        <span class="bar bar-4"></span>
+      </div>
+    </button>
+    <div class="music-info-popup" id="musicInfoPopup">
+      <p class="track-title">Wedding Music</p>
+      <p class="track-status" id="trackStatus">Klik untuk musik</p>
+    </div>
+  </aside>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Dee_Yan-Key/Romantic_Piano/Dee_Yan-Key_-_Wedding_Day.mp3" type="audio/mpeg">
+    <source src="https://cdn.pixabay.com/audio/2022/10/14/audio_9939f792cb.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="js/petals.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
